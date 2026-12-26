@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "providers": {
+    "claude": {
+      "default": "claude-sonnet-5-6",
+      "strong": "claude-opus-5-6",
+      "models": [
+        { "id": "claude-sonnet-5-6", "label": "Sonnet 5.6" },
+        { "id": "claude-opus-5-6", "label": "Opus 5.6" }
+      ]
+    },
+    "codex": {
+      "default": "gpt-6.3-astra",
+      "models": [{ "id": "gpt-6.3-astra", "label": "GPT-6.3 Astra" }]
+    },
+    "agy": {
+      "default": "Gemini Helium (High)",
+      "models": [{ "id": "Gemini Helium (High)", "label": "Gemini Helium" }]
+    },
+    "copilot": {
+      "default": "auto",
+      "models": [{ "id": "auto", "label": "auto" }]
+    }
+  }
+}
